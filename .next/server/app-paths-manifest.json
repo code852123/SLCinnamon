@@ -1,9 +1,21 @@
 {
-  "/page": "app/page.js",
-  "/register/page": "app/register/page.js",
-  "/api/users/route": "app/api/users/route.js",
+  "/_not-found/page": "app/_not-found/page.js",
   "/api/products/route": "app/api/products/route.js",
-  "/shop/page": "app/shop/page.js",
+  "/admin/dashboard/page": "app/admin/dashboard/page.js",
+  "/api/users/[id]/route": "app/api/users/[id]/route.js",
+  "/login/page": "app/login/page.js",
+  "/register/page": "app/register/page.js",
+  "/page": "app/page.js",
   "/shop/[vendorId]/page": "app/shop/[vendorId]/page.js",
-  "/customer/dashboard/page": "app/customer/dashboard/page.js"
+  "/shop/page": "app/shop/page.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/api/test-db/route": "app/api/test-db/route.js",
+  "/api/users/route": "app/api/users/route.js",
+  "/customer/dashboard/page": "app/customer/dashboard/page.js",
+  "/customer/orders/page": "app/customer/orders/page.js",
+  "/vendor/dashboard/page": "app/vendor/dashboard/page.js",
+  "/customer/profile/page": "app/customer/profile/page.js",
+  "/vendor/add-product/page": "app/vendor/add-product/page.js",
+  "/vendor/profile/page": "app/vendor/profile/page.js",
+  "/vendor/products/page": "app/vendor/products/page.js"
 }
